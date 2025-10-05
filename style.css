@@ -1,0 +1,83 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* Updated background with your image */
+    background: url('images/background.jpg') no-repeat center center fixed;
+    background-size: cover; /* Ensures the image covers the entire background */
+    font-family: Arial, sans-serif;
+    color: white; /* Changed text color to white for better contrast against a dark background */
+    text-align: center;
+}
+
+/* Card container */
+.card {
+    background: rgba(0, 0, 0, 0.4); /* Slightly darker transparent background for better readability */
+    padding: 20px;
+    border-radius: 10px;
+    width: 320px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Search Bar */
+.search {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex-grow: 1;
+    padding: 8px;
+    border-radius: 5px;
+    border: 2px solid white;
+    font-size: 16px;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.8); /* Slightly transparent input */
+    color: black;
+}
+
+input:focus {
+    border-color: black;
+}
+
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: white;
+}
+
+button img {
+    width: 20px;
+}
+
+/* Weather Info */
+.weather-icon {
+    width: 100px;
+    margin: 10px auto;
+    display: none; /* Hidden by default */
+}
+
+#weatherMessage {
+    display: block; /* Shown by default */
+}
+
+/* Utility Classes */
+.hidden {
+    display: none;
+}
+
+.center {
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 400px) {
+    .card {
+        width: 90%;
+        padding: 15px;
+    }
+}
